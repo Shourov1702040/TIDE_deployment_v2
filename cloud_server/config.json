@@ -1,0 +1,30 @@
+{
+  "port": 9000,
+  "discovery_port": 9001,
+  "secret": "tide-experiment",
+
+  "images": "real",
+  "images_per_run": 30,
+  "max_image_mb": 100,
+  "copies": [1, 2],
+  "seed": 5,
+
+  "tau": 0.2,
+  "delta": 0.05,
+  "deadline_s": "auto",
+  "answer_limit_s": 10,
+
+  "rounds": 100,
+  "full_scans": 5,
+  "loads": 60,
+  "loss_rounds": 50,
+  "states_select": 40,
+  "states_calibrate": 59,
+  "state_mb": 8,
+  "alpha": 0.05,
+  "outage_probability": 0.15,
+  "outage_mean_s": 8,
+
+  "limit_mbit": 0,
+  "registry": "https://registry-1.docker.io"
+}

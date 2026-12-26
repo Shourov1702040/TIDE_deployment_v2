@@ -1,0 +1,7 @@
+{
+  "cloud_ip": "",
+  "port": 9000,
+  "discovery_port": 9001,
+  "peer_port": 9002,
+  "secret": "tide-experiment"
+}
