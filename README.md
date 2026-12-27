@@ -1,19 +1,3 @@
-# TIDE on real devices (version 2.1)
-
-**If you already used version 1:** copy the new `cloud_server` and `edge_server` over the old folders on **all three devices** and let the system replace the files. Keep the folders `layer_cache` (mini PC) and `store` (Pis), so that nothing has to be downloaded or sent again. Old and new programs do not work together.
-
-**If you already copied the version 2 of 25 December:** only `cloud_server` on the mini PC has changed. The window of the cloud server must show "version 2.1".
-
-New in version 2: the speed of the Wi-Fi is recorded many times. AS-R and TIDE choose their safety margin and their reserve from these recordings, as described in the paper.
-
-One computer is the **cloud server** (your Windows mini PC). Every Raspberry Pi is an **edge server**. The edge servers find the cloud server in the local network and connect to it through Python sockets. You type `start` on the cloud server, and all results are saved there in `cloud_server/results/`.
-
-```
-        Windows mini PC                    cloud_server/   run this first
-         /          \                      TCP port 9000 (found through UDP port 9001)
-  Raspberry Pi 1 --- Raspberry Pi 2        edge_server/    run this on each Pi
-                                           the Pis load layers from each other on TCP port 9002
-```
 
 ## 1. Prepare (once)
 
